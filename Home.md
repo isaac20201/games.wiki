@@ -1,1 +1,1 @@
-Welcome to the games wiki!
+Welcome to games
